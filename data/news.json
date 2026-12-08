@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "date": "2026-12-07T10:28:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a2500d4334072f",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "「推動企業採用Inline XBRL 申報財務報告宣導會」圓滿結束，深化財務報導及永續資訊數位化"
+    },
+    {
+      "date": "2026-12-07T10:06:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a24ff85ffa072b",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "2026年11月集中市場相關數據"
+    },
+    {
+      "date": "2026-12-07T09:36:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a24fdd6c640727",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "摩根投信募集發行之摩根收益傘型證券投資信託基金之摩根日本鑫收益主動式ETF及摩根歐洲鑫收益主動式ETF，自115年12月9日起掛牌上市，並得辦理融資融券"
+    },
+    {
+      "date": "2026-12-07T06:14:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a24f2424ae0712",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "上週外資在集中市場買超289.07億元，買超國泰金8.70萬張最多，另賣超第一金22.71萬張最多"
+    },
+    {
       "date": "2026-12-04T10:59:00+00:00",
       "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a240b5830306e7",
       "snippet": "",
@@ -13,34 +41,6 @@
       "snippet": "",
       "source": "臺灣證券交易所",
       "title": "本週發行量加權股價指數漲幅約為4.21%，上市股票總市值達134.26兆元"
-    },
-    {
-      "date": "2026-12-03T08:34:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a23b0ad6da06d8",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "證交所前進新加坡成果豐碩 深化全球資本鏈結"
-    },
-    {
-      "date": "2026-12-02T10:00:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a23607c1d406c8",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "聚恆科技股份有限公司上市股票自本(115)年12月3日起得為融資融券交易"
-    },
-    {
-      "date": "2026-12-01T10:19:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a2311e714d06bb",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "讓創新板好公司被市場看見 證交所引進外資專業投資人關係(IR)服務"
-    },
-    {
-      "date": "2026-12-01T06:00:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a22fb5f23506a3",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "證交所提醒投資人瞭解證券自營商交易性質與目的，正確判讀買賣超資訊"
     },
     {
       "date": "2026-11-24T19:00:00+00:00",
@@ -85,7 +85,7 @@
       "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026"
     }
   ],
-  "attempted_at": "2026-12-07T04:19:14+00:00",
+  "attempted_at": "2026-12-08T00:34:12+00:00",
   "failed_sources": [],
-  "updated_at": "2026-12-07T04:19:14+00:00"
+  "updated_at": "2026-12-08T00:34:12+00:00"
 }
