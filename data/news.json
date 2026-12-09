@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "date": "2026-12-09T06:10:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a2590c61e1075f",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "證交所持續推動2026年「地球特攻隊」永續行動 「綠林復甦日」共植未來 攜手種下200棵臺灣原生流蘇樹"
+    },
+    {
+      "date": "2026-12-09T06:05:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a258e1efd3075b",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "116年股東會事前登記之「單一憑證IC卡設定作業」，提醒上市公司自115年12月14日起於時限內完成相關設定"
+    },
+    {
       "date": "2026-12-08T10:52:00+00:00",
       "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a255494b990757",
       "snippet": "",
@@ -27,20 +41,6 @@
       "snippet": "",
       "source": "臺灣證券交易所",
       "title": "「創新引領未來：多元技術與市場拓展之路」，證交所舉辦115年下半年度創新板公司法人說明會，將於12月17日起陸續登場"
-    },
-    {
-      "date": "2026-12-07T10:28:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a2500d4334072f",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "「推動企業採用Inline XBRL 申報財務報告宣導會」圓滿結束，深化財務報導及永續資訊數位化"
-    },
-    {
-      "date": "2026-12-07T10:06:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a24ff85ffa072b",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "2026年11月集中市場相關數據"
     },
     {
       "date": "2026-11-24T19:00:00+00:00",
@@ -85,7 +85,7 @@
       "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026"
     }
   ],
-  "attempted_at": "2026-12-08T22:26:56+00:00",
+  "attempted_at": "2026-12-09T07:43:23+00:00",
   "failed_sources": [],
-  "updated_at": "2026-12-08T22:26:56+00:00"
+  "updated_at": "2026-12-09T07:43:23+00:00"
 }
