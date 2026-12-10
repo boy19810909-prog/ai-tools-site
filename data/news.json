@@ -1,6 +1,48 @@
 {
   "articles": [
     {
+      "date": "2026-12-10T01:00:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a25a0779230009",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "當舞蹈遇上科技「黃翊工作室＋」打破藝術想像 創新開啟未來無限可能 證交所「創新板」與文總攜手推出《創新辦桌》第5集"
+    },
+    {
+      "date": "2026-12-09T19:00:00+00:00",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "snippet": "",
+      "source": "美國聯準會（原文英文）",
+      "title": "Federal Reserve issues FOMC statement"
+    },
+    {
+      "date": "2026-12-09T19:00:00+00:00",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "snippet": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOM",
+      "source": "美國聯準會（原文英文）",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
+    },
+    {
+      "date": "2026-12-09T11:05:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a25a7b01d20016",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "臺灣證券交易所榮獲115年國家永續發展獎"
+    },
+    {
+      "date": "2026-12-09T09:29:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a25a2332e3000d",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "115年12月10日除息影響加權股價指數"
+    },
+    {
+      "date": "2026-12-09T08:09:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a259da405a0005",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "貝爾威勒(證券代號：7861)等六檔證券採競價拍賣方式辦理承銷，於12月9日順利完成"
+    },
+    {
       "date": "2026-12-09T06:10:00+00:00",
       "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a2590c61e1075f",
       "snippet": "",
@@ -13,34 +55,6 @@
       "snippet": "",
       "source": "臺灣證券交易所",
       "title": "116年股東會事前登記之「單一憑證IC卡設定作業」，提醒上市公司自115年12月14日起於時限內完成相關設定"
-    },
-    {
-      "date": "2026-12-08T10:52:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a255494b990757",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "佳醫創照健康(股)公司於115年12月8日送件申請股票於臺灣創新板(tib-創)上市"
-    },
-    {
-      "date": "2026-12-08T10:40:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a2553e1aab0751",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "中國信託投信募集發行之「中國信託標普金屬及礦業ETF」、聯博投信募集發行之「聯博全球高息增長主動式ETF」及「聯博未來趨勢創新龍頭主動式ETF」，自115年12月10日起掛牌上市，並得辦理融資融券"
-    },
-    {
-      "date": "2026-12-08T09:45:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a2550bf1f6074d",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "耐特(證券代號：8058)採競價拍賣方式辦理承銷，於12月8日順利完成"
-    },
-    {
-      "date": "2026-12-08T08:59:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a19afd9c01a254e398670749",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "「創新引領未來：多元技術與市場拓展之路」，證交所舉辦115年下半年度創新板公司法人說明會，將於12月17日起陸續登場"
     },
     {
       "date": "2026-11-24T19:00:00+00:00",
@@ -69,23 +83,9 @@
       "snippet": "",
       "source": "美國聯準會（原文英文）",
       "title": "Federal Reserve issues FOMC statement"
-    },
-    {
-      "date": "2026-10-13T18:00:00+00:00",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261013a.htm",
-      "snippet": "",
-      "source": "美國聯準會（原文英文）",
-      "title": "Minutes of the Board's discount rate meetings on August 17, September 9, and September 16, 2026"
-    },
-    {
-      "date": "2026-10-07T18:00:00+00:00",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261007a.htm",
-      "snippet": "",
-      "source": "美國聯準會（原文英文）",
-      "title": "Minutes of the Federal Open Market Committee, September 15-16, 2026"
     }
   ],
-  "attempted_at": "2026-12-09T07:43:23+00:00",
+  "attempted_at": "2026-12-10T01:33:20+00:00",
   "failed_sources": [],
-  "updated_at": "2026-12-09T07:43:23+00:00"
+  "updated_at": "2026-12-10T01:33:20+00:00"
 }
