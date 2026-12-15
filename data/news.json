@@ -1,6 +1,34 @@
 {
   "articles": [
     {
+      "date": "2026-12-14T10:53:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a2742feda1000e",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "臺灣證券交易所針對三集瑞科技國際集團股份有限公司（三集瑞-KY，證券代號: 6862）違反重大訊息規定，處以新臺幣3萬元之違約金"
+    },
+    {
+      "date": "2026-12-14T10:50:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a2742ce915000a",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "台寶生醫(股)公司於115年12月14日送件申請股票於臺灣創新板(tib-創)上市"
+    },
+    {
+      "date": "2026-12-14T10:43:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a2742726360006",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "證交所聯手國發會SIT前進韓國COMEUP，鏈結國際新創生態系拓展臺灣創新板國際能見度"
+    },
+    {
+      "date": "2026-12-14T04:00:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a27274e0b90042",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "上週外資在集中市場賣超1,298.69億元，賣超台新新光金4.99萬張最多，另買超台塑2.68萬張最多"
+    },
+    {
       "date": "2026-12-11T09:59:00+00:00",
       "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a2648d6b7c003d",
       "snippet": "",
@@ -15,20 +43,6 @@
       "title": "禾碩康-KY(證券代號：7874)採競價拍賣方式辦理承銷，於12月11日順利完成"
     },
     {
-      "date": "2026-12-11T07:25:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a263fec1160030",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "全體上市公司(不含金融保險業)115年11月份當月營收較114年同期成長51.98％，累計營業收入較114年同期成長41.11％"
-    },
-    {
-      "date": "2026-12-10T01:00:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a25a0779230009",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "當舞蹈遇上科技「黃翊工作室＋」打破藝術想像 創新開啟未來無限可能 證交所「創新板」與文總攜手推出《創新辦桌》第5集"
-    },
-    {
       "date": "2026-12-09T19:00:00+00:00",
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
       "snippet": "",
@@ -41,20 +55,6 @@
       "snippet": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOM",
       "source": "美國聯準會（原文英文）",
       "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting"
-    },
-    {
-      "date": "2026-12-09T11:05:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a25a7b01d20016",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "臺灣證券交易所榮獲115年國家永續發展獎"
-    },
-    {
-      "date": "2026-12-09T09:29:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a25a2332e3000d",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "115年12月10日除息影響加權股價指數"
     },
     {
       "date": "2026-11-24T19:00:00+00:00",
@@ -85,7 +85,7 @@
       "title": "Federal Reserve issues FOMC statement"
     }
   ],
-  "attempted_at": "2026-12-14T02:31:19+00:00",
+  "attempted_at": "2026-12-15T08:43:55+00:00",
   "failed_sources": [],
-  "updated_at": "2026-12-14T02:31:19+00:00"
+  "updated_at": "2026-12-15T08:43:55+00:00"
 }
