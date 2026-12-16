@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "date": "2026-12-15T10:24:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a2793ca5c3001a",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "裕慶金屬股份有限公司(公司簡稱：裕慶-KY，公司代號：6957)上市普通股暨以其為標的之上市認購(售)權證自115年12月16日起暫停交易"
+    },
+    {
+      "date": "2026-12-15T09:18:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a278ff7da40016",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "宏碁遊戲股份有限公司上市股票自本（115）年 12 月 16 日起得為融資融券交易"
+    },
+    {
       "date": "2026-12-14T10:53:00+00:00",
       "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a2742feda1000e",
       "snippet": "",
@@ -27,20 +41,6 @@
       "snippet": "",
       "source": "臺灣證券交易所",
       "title": "上週外資在集中市場賣超1,298.69億元，賣超台新新光金4.99萬張最多，另買超台塑2.68萬張最多"
-    },
-    {
-      "date": "2026-12-11T09:59:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a2648d6b7c003d",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "本週發行量加權股價指數跌幅約為10.13%，上市股票總市值達120.70兆元"
-    },
-    {
-      "date": "2026-12-11T07:36:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2594e8801a26408b7b60039",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "禾碩康-KY(證券代號：7874)採競價拍賣方式辦理承銷，於12月11日順利完成"
     },
     {
       "date": "2026-12-09T19:00:00+00:00",
@@ -85,7 +85,7 @@
       "title": "Federal Reserve issues FOMC statement"
     }
   ],
-  "attempted_at": "2026-12-15T08:43:55+00:00",
+  "attempted_at": "2026-12-16T05:04:23+00:00",
   "failed_sources": [],
-  "updated_at": "2026-12-15T08:43:55+00:00"
+  "updated_at": "2026-12-16T05:04:23+00:00"
 }
