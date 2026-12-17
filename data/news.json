@@ -1,6 +1,13 @@
 {
   "articles": [
     {
+      "date": "2026-12-17T01:00:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a27e25adaf003b",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "以火為筆 舞出創新 「即將成真火舞團」點亮國際舞臺 證交所「創新板」與文總攜手推出《創新辦桌》第六集"
+    },
+    {
       "date": "2026-12-16T10:42:00+00:00",
       "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a27e731f8e004c",
       "snippet": "",
@@ -34,13 +41,6 @@
       "snippet": "",
       "source": "臺灣證券交易所",
       "title": "宏碁遊戲股份有限公司上市股票自本（115）年 12 月 16 日起得為融資融券交易"
-    },
-    {
-      "date": "2026-12-14T10:53:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a2742feda1000e",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "臺灣證券交易所針對三集瑞科技國際集團股份有限公司（三集瑞-KY，證券代號: 6862）違反重大訊息規定，處以新臺幣3萬元之違約金"
     },
     {
       "date": "2026-12-09T19:00:00+00:00",
@@ -85,7 +85,7 @@
       "title": "Federal Reserve issues FOMC statement"
     }
   ],
-  "attempted_at": "2026-12-16T20:19:48+00:00",
+  "attempted_at": "2026-12-17T03:17:59+00:00",
   "failed_sources": [],
-  "updated_at": "2026-12-16T20:19:48+00:00"
+  "updated_at": "2026-12-17T03:17:59+00:00"
 }

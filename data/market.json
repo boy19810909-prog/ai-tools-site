@@ -1,10 +1,10 @@
 {
-  "attempted_at": "2026-12-16T20:19:50+00:00",
-  "change": -926.11,
-  "date": "2026-12-15",
+  "attempted_at": "2026-12-17T03:18:01+00:00",
+  "change": 764.46,
+  "date": "2026-12-16",
   "error": null,
   "source": "https://openapi.twse.com.tw/v1/exchangeReport/FMTQIK",
-  "taiex": 36102.06,
-  "trade_value": 628025862366,
-  "updated_at": "2026-12-16T20:19:50+00:00"
+  "taiex": 36866.52,
+  "trade_value": 895544782252,
+  "updated_at": "2026-12-17T03:18:01+00:00"
 }
