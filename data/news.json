@@ -1,6 +1,20 @@
 {
   "articles": [
     {
+      "date": "2026-12-23T06:47:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a2a1a823680144",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "饗賓(證券代號：7883)採競價拍賣方式辦理承銷，於今(12/23)日順利完成"
+    },
+    {
+      "date": "2026-12-23T06:32:00+00:00",
+      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a2a199e2320140",
+      "snippet": "",
+      "source": "臺灣證券交易所",
+      "title": "證交所「揚利躍升」賀羊年，限量紅包袋及春聯開放領取"
+    },
+    {
       "date": "2026-12-22T10:08:00+00:00",
       "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a29d3aa3e700e6",
       "snippet": "",
@@ -27,20 +41,6 @@
       "snippet": "",
       "source": "臺灣證券交易所",
       "title": "首屆綠色證券認證結果出爐 44家上市櫃公司獲證"
-    },
-    {
-      "date": "2026-12-21T09:40:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a297ff45c000cd",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "全體證券商115年11月稅後淨利14.02億元，累計稅後淨利2,101.76億元"
-    },
-    {
-      "date": "2026-12-21T09:22:00+00:00",
-      "link": "https://www.twse.com.tw/rwd/zh/news/newsDetail/8a8216d6a2736a5201a297e99de700c9",
-      "snippet": "",
-      "source": "臺灣證券交易所",
-      "title": "華南永昌投信募集發行之華南永昌娛樂科技ETF，自115年12月23日起掛牌上市，並得辦理融資融券"
     },
     {
       "date": "2026-12-09T19:00:00+00:00",
@@ -85,7 +85,7 @@
       "title": "Federal Reserve issues FOMC statement"
     }
   ],
-  "attempted_at": "2026-12-23T03:22:40+00:00",
+  "attempted_at": "2026-12-23T17:55:44+00:00",
   "failed_sources": [],
-  "updated_at": "2026-12-23T03:22:40+00:00"
+  "updated_at": "2026-12-23T17:55:44+00:00"
 }
